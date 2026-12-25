@@ -10,3 +10,10 @@ htmlcov/
 build/
 dist/
 .DS_Store
+
+# general
+*.env
+
+# jetbrains
+.idea
+*.iml
